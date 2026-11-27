@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+local-dev/pgdata
+local-dev/node_modules
+local-dev/postgrest
+local-dev/*.log
+local-dev/.uploads
+.env.production.local

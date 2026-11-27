@@ -1,0 +1,8 @@
+dist
+node_modules
+local-dev
+supabase
+public
+*.css
+*.md
+*.json

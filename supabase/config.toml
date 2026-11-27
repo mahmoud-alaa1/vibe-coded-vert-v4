@@ -1,0 +1,7 @@
+# Used by the Supabase CLI (optional). Sign-ups are closed: only a manager creates accounts.
+project_id = "vert"
+[auth]
+enable_signup = false
+site_url = "http://localhost:5173"
+[functions.admin-users]
+verify_jwt = true
